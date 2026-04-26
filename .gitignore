@@ -1,0 +1,10 @@
+# Python
+*.pyc
+__pycache__/
+
+# Pygbag build
+build/
+
+# Development
+.env
+*.egg-info/
